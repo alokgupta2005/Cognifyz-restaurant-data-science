@@ -3,7 +3,6 @@
 Data science internship tasks completed for **Cognifyz Technologies**, built around a restaurant dataset covering location, cuisine, cost, and rating information. The project is split into three Jupyter notebooks, each tackling a distinct problem: rating prediction, restaurant recommendation, and exploratory/geographic analysis.
 
 ## Project Structure
-
 ```
 Cognifyz Task/
 ├── Restaurent Task 1.ipynb   # Restaurant rating prediction
